@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MD Rakin Afsar — CSE Engineer &amp; Systems Builder</title>
+<meta name="description" content="Portfolio of MD Rakin Afsar — CSE undergraduate and UI/UX designer &amp; developer building networked systems, ML pipelines, and full-stack applications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo">RK<span class="logo-dot">.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" data-nav>About</a>
+      <a href="#services" data-nav>Services</a>
+      <a href="#skills" data-nav>Skills</a>
+      <a href="#projects" data-nav>Projects</a>
+      <a href="#vision" data-nav>Vision</a>
+      <a href="#reviews" data-nav>Reviews</a>
+      <a href="#contact" data-nav>Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Get in touch</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="signal" class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="status-badge mono"><span class="status-dot"></span>Open to internships &amp; collaboration</p>
+      <p class="hero-name"><span class="hero-name-grad">Rakin</span> <span class="accent">Afsar</span><span class="accent-amber">.</span></p>
+      <p class="eyebrow mono">CSE Undergraduate, Green University of Bangladesh — UI/UX Designer &amp; Developer</p>
+      <h1 class="hero-title">
+        I build systems that<br>
+        move <span class="accent">signals</span>, <span class="accent-amber">data</span> and decisions.
+      </h1>
+      <p class="hero-sub">
+        Networked systems, full-stack web apps, and ML pipelines —
+        from DSP simulators to disease-detection models, built and shipped end to end.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn-ghost">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="hero-scroll mono">SCROLL <span class="arrow">↓</span></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <p class="tag mono">FIG. 01 — ABOUT</p>
+      <div class="about-grid">
+        <h2 class="section-title reveal">
+          Curious about how systems talk to each other — <span class="text-dim">whether that's bits over a wire, layers in a neural net, or a form talking to a database.</span>
+        </h2>
+        <div class="about-body reveal">
+          <p>
+            I'm a Computer Science &amp; Engineering student at Green University of Bangladesh,
+            currently working across coursework in Data Communication Systems, Machine Learning,
+            and Software Engineering — usually with two or three project builds running in parallel.
+          </p>
+          <p>
+            My interest sits at the intersection of <strong>networked systems</strong>,
+            <strong>full-stack development</strong>, and <strong>applied machine learning</strong> —
+            I like taking something theoretical (a channel-coding scheme, a classification model)
+            and turning it into something you can click, watch, or measure.
+          </p>
+          <a href="#" class="link-arrow mono">Download résumé →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section section-alt" id="services">
+    <div class="section-inner">
+      <p class="tag mono">FIG. 02 — SERVICES</p>
+      <h2 class="section-title reveal">What I build</h2>
+      <div class="services-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-inner">
+      <p class="tag mono">FIG. 03 — SKILLS</p>
+      <h2 class="section-title reveal">Toolkit</h2>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-alt" id="projects">
+    <div class="section-inner">
+      <p class="tag mono">FIG. 04 — PROJECTS</p>
+      <h2 class="section-title reveal">Selected builds</h2>
+
+      <div class="filter-bar reveal" id="filterBar">
+        <button class="filter-btn is-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="ml">Machine Learning</button>
+        <button class="filter-btn" data-filter="systems">Systems</button>
+        <button class="filter-btn" data-filter="networking">Networking</button>
+        <button class="filter-btn" data-filter="algorithms">Algorithms</button>
+      </div>
+
+      <div class="project-grid" id="projectGrid"></div>
+    </div>
+  </section>
+
+  <!-- VISION -->
+  <section class="section" id="vision">
+    <div class="section-inner">
+      <p class="tag mono">FIG. 05 — VISION</p>
+      <h2 class="section-title reveal">Where this is headed</h2>
+      <div class="vision-grid" id="visionGrid"></div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section section-alt" id="reviews">
+    <div class="section-inner">
+      <p class="tag mono">FIG. 06 — REVIEWS</p>
+      <h2 class="section-title reveal">What people say</h2>
+      <div class="reviews-grid" id="reviewsGrid"></div>
+      <p class="reviews-note mono">Placeholder quotes — swap in real feedback from instructors, teammates or collaborators.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-contact" id="contact">
+    <div class="section-inner">
+      <p class="tag mono">FIG. 07 — CONTACT</p>
+      <h2 class="section-title reveal">Let's build something.</h2>
+      <p class="contact-sub reveal">
+        Open to internships, research collaboration, and interesting problems in
+        systems, ML, or the web.
+      </p>
+      <div class="contact-links reveal">
+        <a href="mailto:mdrakinabsarjibon376@gmail.com" class="contact-link">
+          <span class="contact-label mono">EMAIL</span>
+          <span class="contact-value">mdrakinabsarjibon376@gmail.com</span>
+        </a>
+        <a href="tel:+8801860298107" class="contact-link">
+          <span class="contact-label mono">PHONE</span>
+          <span class="contact-value">+880 1860-298107</span>
+        </a>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label mono">GITHUB</span>
+          <span class="contact-value">github.com/yourhandle</span>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label mono">LINKEDIN</span>
+          <span class="contact-value">linkedin.com/in/yourhandle</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner mono">
+    <span>© <span id="year"></span> MD Rakin Afsar. Built with HTML, CSS &amp; JS.</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
