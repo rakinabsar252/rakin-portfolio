@@ -55,12 +55,26 @@ const projects = [
     stack: "Java Sockets · Swing · BFS/A*",
     tags: ["algorithms", "systems"],
     link: "#"
+  },
+  {
+    title: "Security System",
+    desc: "Access-control and alarm logic built at the hardware level — port I/O, interrupt handling and state logic written directly in x86 Assembly.",
+    stack: "x86 Assembly · MASM",
+    tags: ["systems"],
+    link: "#"
+  },
+  {
+    title: "True & Travel System",
+    desc: "Travel booking and management platform with a relational schema, server-rendered pages and full CRUD flows over MySQL.",
+    stack: "HTML · CSS · MySQL",
+    tags: ["web"],
+    link: "#"
   }
 ];
 
 const skills = [
-  { group: "Languages", items: ["C", "Java", "Python", "JavaScript"] },
-  { group: "Web & Backend", items: ["Flask", "Supabase", "HTML / CSS", "Node basics"] },
+  { group: "Languages", items: ["C", "Java", "Python", "JavaScript", "Assembly", "MATLAB"] },
+  { group: "Web & Backend", items: ["Flask", "Supabase", "HTML / CSS", "MySQL"] },
   { group: "Machine Learning", items: ["CNN", "XGBoost", "LightGBM", "Random Forest"] },
   { group: "Tools", items: ["Git & GitHub", "NetBeans", "Streamlit", "Google Colab"] }
 ];
@@ -443,7 +457,7 @@ animate();
 // ===================== HERO: entrance + magnetic buttons =====================
 if (!reduceMotion) {
   const heroEls = document.querySelectorAll(
-    ".status-badge, .hero-name, .eyebrow, .hero-title, .hero-sub, .hero-actions, .hero-scroll"
+    ".hero-avatar, .status-badge, .hero-name, .eyebrow, .hero-title, .hero-sub, .hero-actions, .hero-scroll"
   );
   heroEls.forEach((el, i) => {
     el.classList.add("hero-enter");
