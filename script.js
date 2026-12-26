@@ -6,7 +6,8 @@ const projects = [
     stack: "Python · DistilBERT · LSTM · TF-IDF",
     tags: ["nlp", "ml"],
     link: "https://github.com/rakinabsar252/MindGuard-Suicidal-Sentence-Detection",
-    repo: "MindGuard-Suicidal-Sentence-Detection"
+    repo: "MindGuard-Suicidal-Sentence-Detection",
+    image: "assets/mindguard-banner.png"
   },
   {
     title: "FoodSave — Smart Food Expiry & Inventory Management",
