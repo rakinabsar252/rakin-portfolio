@@ -93,7 +93,7 @@ const projects = [
 ];
 
 const skills = [
-  { group: "Languages", items: ["C", "Java", "Python", "JavaScript", "Assembly", "MATLAB"] },
+  { group: "Languages", items: ["C", "Java", "Python", "JavaScript", "Bash / Shell Scripting", "Assembly", "MATLAB"] },
   { group: "Web & Backend", items: ["Flask", "Supabase", "HTML / CSS", "MySQL"] },
   { group: "Machine Learning", items: ["CNN", "XGBoost", "LightGBM", "Random Forest"] },
   { group: "Tools", items: ["Git & GitHub", "NetBeans", "Streamlit", "Google Colab"] }
