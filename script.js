@@ -50,11 +50,12 @@ const projects = [
     link: "#"
   },
   {
-    title: "PCM Lab — Pulse Code Modulation",
+    title: "Pulse Code Modulation",
     desc: "Pulse Code Modulation simulator: sampling, quantization and encoding of an analog signal into digital bits, with noise, spectrum view and WAV export.",
     stack: "HTML · CSS · JavaScript",
     tags: ["systems", "networking"],
-    link: "#"
+    link: "#",
+    image: "assets/pcm-banner.png"
   },
   {
     title: "Metro Rail CEP",
