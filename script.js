@@ -14,7 +14,7 @@ const projects = [
     stack: "Linux · Bash · Shell Scripting",
     tags: ["os", "systems"],
     link: "https://github.com/rakinabsar252/FoodSave",
-    image: "assets/foodsave-banner.png",
+    image: "assets/foodsave-card.png",
     repo: "FoodSave"
   },
   {
@@ -197,7 +197,7 @@ grid.innerHTML = list.map(p => {
   const cat = categoryMeta[p.tags[0]] || categoryMeta.web;
   return `
   <article class="project-card reveal" data-tags="${p.tags.join(' ')}" style="--cat:${cat.color};--cat-dim:${cat.dim}">
-    <div class="project-thumb">${p.image ? `<img src="${p.image}" alt="${p.title}" style="width:100%;height:100%;object-fit:cover;display:block">` : `<span class="project-thumb-glyph">${cat.glyph}</span>`}</div>
+    <div class="project-thumb">${p.image ? `<img src="${p.image}" alt="${p.title}" style="width:100%;height:100%;object-fit:contain;background:#fff;display:block">` : `<span class="project-thumb-glyph">${cat.glyph}</span>`}</div>
     <div class="project-head">
       <h3 class="project-title">${p.title}</h3>
       <a href="${p.link}" class="project-link" aria-label="Open ${p.title} repository">↗</a>
