@@ -19,6 +19,15 @@ const projects = [
     repo: "FoodSave"
   },
   {
+    title: "GreenWorld — Tour & Travel",
+    desc: "Full travel booking web app: tour packages and hotel booking, customer accounts and dashboard, and a complete admin panel — all database-driven.",
+    stack: "PHP · MySQL · HTML · CSS · JavaScript",
+    tags: ["web"],
+    link: "https://github.com/rakinabsar252/GreenWorld-Tour-Travel",
+    repo: "GreenWorld-Tour-Travel",
+    image: "https://raw.githubusercontent.com/rakinabsar252/GreenWorld-Tour-Travel/main/images/i1.jpg"
+  },
+  {
     title: "Amar Krishi",
     desc: "Flask-based agricultural platform with leaf-disease detection, image validation heuristics, and persistent Supabase-backed uploads.",
     stack: "Flask · Supabase · Python",
