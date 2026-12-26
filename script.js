@@ -50,8 +50,8 @@ const projects = [
     link: "#"
   },
   {
-    title: "PCM Lab Simulator",
-    desc: "Browser-based DSP simulator — sampling, quantization, AWGN noise, bit-error injection, FFT spectrum view, and WAV export.",
+    title: "PCM Lab — Pulse Code Modulation",
+    desc: "Pulse Code Modulation simulator: sampling, quantization and encoding of an analog signal into digital bits, with noise, spectrum view and WAV export.",
     stack: "HTML · CSS · JavaScript",
     tags: ["systems", "networking"],
     link: "#"
