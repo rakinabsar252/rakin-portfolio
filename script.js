@@ -59,7 +59,8 @@ const projects = [
     stack: "Python · Tkinter",
     tags: ["algorithms"],
     link: "https://github.com/rakinabsar252/Maze_Solving-in-Python",
-    repo: "Maze_Solving-in-Python"
+    repo: "Maze_Solving-in-Python",
+    image: "https://raw.githubusercontent.com/rakinabsar252/Maze_Solving-in-Python/main/maze.png"
   },
   {
     title: "MailBox / MailSim",
