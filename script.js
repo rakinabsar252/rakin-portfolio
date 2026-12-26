@@ -1,6 +1,14 @@
 // ===================== DATA =====================
 const projects = [
   {
+    title: "MindGuard — Suicidal Sentence Detection",
+    desc: "NLP lab project (CSE 414): combined 20,000-row dataset with blind annotation verification (kappa 0.53), TF-IDF baselines, LSTM and fine-tuned DistilBERT reaching 96.33% accuracy and 96.65% suicide recall. IEEE-format paper included.",
+    stack: "Python · DistilBERT · LSTM · TF-IDF",
+    tags: ["ml"],
+    link: "https://github.com/rakinabsar252/MindGuard-Suicidal-Sentence-Detection",
+    repo: "MindGuard-Suicidal-Sentence-Detection"
+  },
+  {
     title: "Amar Krishi",
     desc: "Flask-based agricultural platform with leaf-disease detection, image validation heuristics, and persistent Supabase-backed uploads.",
     stack: "Flask · Supabase · Python",
@@ -12,7 +20,8 @@ const projects = [
     desc: "ML app classifying 38 plant disease classes with CNN, XGBoost, LightGBM and Random Forest models, deployed on Streamlit Cloud.",
     stack: "CNN · XGBoost · LightGBM · Streamlit",
     tags: ["ml"],
-    link: "#"
+    link: "https://github.com/rakinabsar252/Smart-Crop-Disease-Yield-Prediction",
+    repo: "Smart-Crop-Disease-Yield-Prediction"
   },
   {
     title: "BikeRent",
@@ -40,14 +49,16 @@ const projects = [
     desc: "Visual maze-solving app with procedural generation and animated BFS, DFS and A* pathfinding, drawn interactively on canvas.",
     stack: "Python · Tkinter",
     tags: ["algorithms"],
-    link: "#"
+    link: "https://github.com/rakinabsar252/Maze_Solving-in-Python",
+    repo: "Maze_Solving-in-Python"
   },
   {
     title: "MailBox / MailSim",
     desc: "Java email simulation system implementing CRC-32 error detection, AES-128/CBC encryption, and sliding-window flow control.",
     stack: "Java · NetBeans",
     tags: ["networking", "systems"],
-    link: "#"
+    link: "https://github.com/rakinabsar252/Email_Simulation_System_in_java",
+    repo: "Email_Simulation_System_in_java"
   },
   {
     title: "Ludo & Smart Traffic Simulation",
@@ -169,7 +180,9 @@ const categoryMeta = {
 };
 
 const grid = document.getElementById("projectGrid");
-grid.innerHTML = projects.map(p => {
+
+function renderProjects(list) {
+grid.innerHTML = list.map(p => {
   const cat = categoryMeta[p.tags[0]] || categoryMeta.web;
   return `
   <article class="project-card reveal" data-tags="${p.tags.join(' ')}" style="--cat:${cat.color};--cat-dim:${cat.dim}">
@@ -186,6 +199,33 @@ grid.innerHTML = projects.map(p => {
   </article>
 `;
 }).join('');
+}
+
+renderProjects(projects);
+
+// ===================== AUTO-SYNC FROM GITHUB =====================
+// Any new public repository added on GitHub appears here automatically
+// on the next page load — no code change needed.
+fetch("https://api.github.com/users/rakinabsar252/repos?per_page=100&sort=updated")
+  .then(r => r.ok ? r.json() : Promise.reject(r.status))
+  .then(repos => {
+    const known = new Set(projects.map(p => (p.repo || "").toLowerCase()));
+    const extra = repos
+      .filter(r => !r.fork && r.name !== "rakin-portfolio" && !known.has(r.name.toLowerCase()))
+      .map(r => ({
+        title: r.name.replace(/[-_]+/g, " "),
+        desc: r.description || "Public project on GitHub — open the repository to see the code and details.",
+        stack: r.language || "GitHub",
+        tags: ["web"],
+        link: r.html_url,
+        repo: r.name
+      }));
+    if (extra.length) {
+      renderProjects([...projects, ...extra]);
+      grid.querySelectorAll(".project-card").forEach(c => c.classList.add("is-visible"));
+    }
+  })
+  .catch(() => { /* offline or rate-limited: curated projects stay visible */ });
 
 // ===================== RENDER SKILLS =====================
 const skillsGrid = document.getElementById("skillsGrid");
