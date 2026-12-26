@@ -446,3 +446,6 @@ a{ color: inherit; text-decoration: none; }
   .services-grid{ grid-template-columns: 1fr; }
   .hero-avatar{ width: 118px; height: 118px; }
 }
+
+.project-thumb.has-image{height:170px;opacity:1;background:none}
+.project-card:hover .project-thumb.has-image{opacity:1;transform:none}
