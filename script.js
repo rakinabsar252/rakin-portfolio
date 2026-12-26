@@ -4,9 +4,17 @@ const projects = [
     title: "MindGuard — Suicidal Sentence Detection",
     desc: "NLP lab project (CSE 414): combined 20,000-row dataset with blind annotation verification (kappa 0.53), TF-IDF baselines, LSTM and fine-tuned DistilBERT reaching 96.33% accuracy and 96.65% suicide recall. IEEE-format paper included.",
     stack: "Python · DistilBERT · LSTM · TF-IDF",
-    tags: ["ml"],
+    tags: ["nlp", "ml"],
     link: "https://github.com/rakinabsar252/MindGuard-Suicidal-Sentence-Detection",
     repo: "MindGuard-Suicidal-Sentence-Detection"
+  },
+  {
+    title: "FoodSave — Smart Food Expiry & Inventory Management",
+    desc: "Operating System Lab project (CSE 402): Linux Bash system for perishable inventory — expiry alerts, EEF scheduling, expiry-based discounts, sales and reports, with login and flat-file storage.",
+    stack: "Linux · Bash · Shell Scripting",
+    tags: ["os", "systems"],
+    link: "https://github.com/rakinabsar252/FoodSave",
+    repo: "FoodSave"
   },
   {
     title: "Amar Krishi",
@@ -176,7 +184,9 @@ const categoryMeta = {
   ml:          { color: "var(--violet)", dim: "var(--violet-dim)", glyph: "◈" },
   systems:     { color: "var(--copper)", dim: "var(--copper-dim)", glyph: "⚡" },
   networking:  { color: "var(--teal)",   dim: "var(--teal-dim)",   glyph: "⬡" },
-  algorithms:  { color: "var(--green)",  dim: "var(--green-dim)",  glyph: "▣" }
+  algorithms:  { color: "var(--green)",  dim: "var(--green-dim)",  glyph: "▣" },
+  nlp:         { color: "var(--violet)", dim: "var(--violet-dim)", glyph: "◈" },
+  os:          { color: "var(--copper)", dim: "var(--copper-dim)", glyph: "⚙" }
 };
 
 const grid = document.getElementById("projectGrid");
