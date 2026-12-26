@@ -60,7 +60,7 @@ const projects = [
     tags: ["algorithms"],
     link: "https://github.com/rakinabsar252/Maze_Solving-in-Python",
     repo: "Maze_Solving-in-Python",
-    image: "https://raw.githubusercontent.com/rakinabsar252/Maze_Solving-in-Python/main/maze.png"
+    image: "assets/maze-banner.png"
   },
   {
     title: "MailBox / MailSim",
