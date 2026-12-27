@@ -53,6 +53,26 @@ const projects = [
     repo: "Email_Simulation_System_in_java"
   },
   {
+    title: "Pulse Code Modulation",
+    desc: "Pulse Code Modulation simulator: sampling, quantization and encoding of an analog signal into digital bits, with noise, spectrum view and WAV export.",
+    stack: "HTML · CSS · JavaScript",
+    tags: ["systems", "networking"],
+    link: "#",
+    image: "assets/pcm-banner.png", imgPos: "center top"
+  },
+  {
+    title: "Metro Rail CEP",
+    desc: "Wireless communication & safety system design for Dhaka MRT Line-6 — OFDM/DSSS/TDMA schemes and link-budget analysis.",
+    stack: "OFDM · DSSS · TDMA",
+    tags: ["networking"], link: "#",
+  },
+  {
+    title: "Security System",
+    desc: "Access-control and alarm logic built at the hardware level — port I/O, interrupt handling and state logic written directly in x86 Assembly.",
+    stack: "x86 Assembly · MASM",
+    tags: ["systems"], link: "#",
+  },
+  {
     icon: "◈",
     title: "Applied Machine Learning",
     desc: "End-to-end ML pipelines — from data prep and model training (CNN, XGBoost, LightGBM) to deployment on Streamlit.",
