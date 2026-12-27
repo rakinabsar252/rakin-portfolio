@@ -15,7 +15,7 @@ const projects = [
     stack: "Linux · Bash · Shell Scripting",
     tags: ["os", "systems"],
     link: "https://github.com/rakinabsar252/FoodSave",
-    image: "assets/foodsave-card.png",
+    image: "assets/foodsave-card.png", imgFit: "contain", imgPos: "center",
     repo: "FoodSave"
   },
   {
@@ -209,7 +209,7 @@ grid.innerHTML = list.map(p => {
   const cat = categoryMeta[p.tags[0]] || categoryMeta.web;
   return `
   <article class="project-card reveal" data-tags="${p.tags.join(' ')}" style="--cat:${cat.color};--cat-dim:${cat.dim}">
-    <div class="project-thumb${p.image ? " has-image" : ""}">${p.image ? `<img src="${p.image}" alt="${p.title}" style="width:100%;height:100%;object-fit:cover;object-position:${p.imgPos || "center"};display:block">` : `<span class="project-thumb-glyph">${cat.glyph}</span>`}</div>
+    <div class="project-thumb${p.image ? " has-image" : ""}">${p.image ? `<img src="${p.image}" alt="${p.title}" style="width:100%;height:100%;object-fit:${p.imgFit || "cover"};object-position:${p.imgPos || "center"};background:#fff;display:block">` : `<span class="project-thumb-glyph">${cat.glyph}</span>`}</div>
     <div class="project-head">
       <h3 class="project-title">${p.title}</h3>
       <a href="${p.link}" class="project-link" aria-label="Open ${p.title} repository">↗</a>
