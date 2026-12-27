@@ -28,34 +28,12 @@ const projects = [
     image: "https://raw.githubusercontent.com/rakinabsar252/GreenWorld-Tour-Travel/main/images/i1.jpg"
   },
   {
-    title: "Amar Krishi",
-    desc: "Flask-based agricultural platform with leaf-disease detection, image validation heuristics, and persistent Supabase-backed uploads.",
-    stack: "Flask · Supabase · Python",
-    tags: ["web", "ml"],
-    link: "#"
-  },
-  {
     title: "Smart Crop Disease & Yield Prediction",
     desc: "ML app classifying 38 plant disease classes with CNN, XGBoost, LightGBM and Random Forest models, deployed on Streamlit Cloud.",
     stack: "CNN · XGBoost · LightGBM · Streamlit",
     tags: ["ml"],
     link: "https://github.com/rakinabsar252/Smart-Crop-Disease-Yield-Prediction",
     repo: "Smart-Crop-Disease-Yield-Prediction"
-  },
-  {
-    title: "Pulse Code Modulation",
-    desc: "Pulse Code Modulation simulator: sampling, quantization and encoding of an analog signal into digital bits, with noise, spectrum view and WAV export.",
-    stack: "HTML · CSS · JavaScript",
-    tags: ["systems", "networking"],
-    link: "#",
-    image: "assets/pcm-banner.png", imgPos: "center top"
-  },
-  {
-    title: "Metro Rail CEP",
-    desc: "Wireless communication & safety system design for Dhaka MRT Line-6 — OFDM/DSSS/TDMA schemes and link-budget analysis.",
-    stack: "OFDM · DSSS · TDMA",
-    tags: ["networking"],
-    link: "#"
   },
   {
     title: "Maze Solver",
@@ -73,13 +51,6 @@ const projects = [
     tags: ["networking", "systems"],
     link: "https://github.com/rakinabsar252/Email_Simulation_System_in_java",
     repo: "Email_Simulation_System_in_java"
-  },
-  {
-    title: "Security System",
-    desc: "Access-control and alarm logic built at the hardware level — port I/O, interrupt handling and state logic written directly in x86 Assembly.",
-    stack: "x86 Assembly · MASM",
-    tags: ["systems"],
-    link: "#"
   },
   {
     icon: "◈",
