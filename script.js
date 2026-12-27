@@ -43,13 +43,6 @@ const projects = [
     repo: "Smart-Crop-Disease-Yield-Prediction"
   },
   {
-    title: "BikeRent",
-    desc: "Bicycle rental application with a full Supabase backend — Row Level Security and Realtime subscriptions for live availability.",
-    stack: "Supabase · JavaScript",
-    tags: ["web"],
-    link: "#"
-  },
-  {
     title: "Pulse Code Modulation",
     desc: "Pulse Code Modulation simulator: sampling, quantization and encoding of an analog signal into digital bits, with noise, spectrum view and WAV export.",
     stack: "HTML · CSS · JavaScript",
@@ -82,41 +75,11 @@ const projects = [
     repo: "Email_Simulation_System_in_java"
   },
   {
-    title: "Ludo & Smart Traffic Simulation",
-    desc: "Socket-programming projects — a multiplayer Ludo game and a traffic simulator using BFS/A* pathfinding over a live Swing UI.",
-    stack: "Java Sockets · Swing · BFS/A*",
-    tags: ["algorithms", "systems"],
-    link: "#"
-  },
-  {
     title: "Security System",
     desc: "Access-control and alarm logic built at the hardware level — port I/O, interrupt handling and state logic written directly in x86 Assembly.",
     stack: "x86 Assembly · MASM",
     tags: ["systems"],
     link: "#"
-  },
-  {
-    title: "True & Travel System",
-    desc: "Travel booking and management platform with a relational schema, server-rendered pages and full CRUD flows over MySQL.",
-    stack: "HTML · CSS · MySQL",
-    tags: ["web"],
-    link: "#"
-  }
-];
-
-const skills = [
-  { group: "Languages", items: ["C", "Java", "Python", "JavaScript", "Bash / Shell Scripting", "Assembly", "MATLAB"] },
-  { group: "Web & Backend", items: ["Flask", "Supabase", "HTML / CSS", "MySQL"] },
-  { group: "Machine Learning", items: ["CNN", "XGBoost", "LightGBM", "Random Forest"] },
-  { group: "Tools", items: ["Git & GitHub", "NetBeans", "Streamlit", "Google Colab"] }
-];
-
-const services = [
-  {
-    icon: "⬡",
-    title: "Networked Systems",
-    desc: "Protocol design and simulation — channel coding, link-budget analysis, and wireless scheme modeling (OFDM, DSSS, TDMA).",
-    tags: ["Protocols", "DSP", "Link Budget"]
   },
   {
     icon: "◈",
