@@ -28,6 +28,13 @@ const projects = [
     image: "https://raw.githubusercontent.com/rakinabsar252/GreenWorld-Tour-Travel/main/images/i1.jpg"
   },
   {
+    title: "Amar Krishi",
+    desc: "Flask-based agricultural platform with leaf-disease detection, image validation heuristics, and persistent Supabase-backed uploads.",
+    stack: "Flask · Supabase · Python",
+    tags: ["web", "ml"],
+    link: "#"
+  },
+  {
     title: "Smart Crop Disease & Yield Prediction",
     desc: "ML app classifying 38 plant disease classes with CNN, XGBoost, LightGBM and Random Forest models, deployed on Streamlit Cloud.",
     stack: "CNN · XGBoost · LightGBM · Streamlit",
@@ -71,7 +78,17 @@ const projects = [
     desc: "Access-control and alarm logic built at the hardware level — port I/O, interrupt handling and state logic written directly in x86 Assembly.",
     stack: "x86 Assembly · MASM",
     tags: ["systems"], link: "#",
-  },
+  }
+];
+
+const skills = [
+  { group: "Languages", items: ["C", "Java", "Python", "JavaScript", "Bash / Shell Scripting", "Assembly", "MATLAB"] },
+  { group: "Web Development", items: ["HTML", "CSS", "PHP", "MySQL", "Flask", "Supabase"] },
+  { group: "Machine Learning & NLP", items: ["DistilBERT", "LSTM", "TF-IDF", "CNN", "XGBoost", "LightGBM", "Streamlit"] },
+  { group: "Systems & Tools", items: ["Linux", "Git & GitHub", "NetBeans", "Tkinter", "Socket Programming"] }
+];
+
+const services = [
   {
     icon: "◈",
     title: "Applied Machine Learning",
