@@ -320,8 +320,17 @@ const revealObserver = new IntersectionObserver((entries) => {
       revealObserver.unobserve(entry.target);
     }
   });
-}, { threshold: 0.15 });
+}, { threshold: 0, rootMargin: "0px 0px 200px 0px" });
 document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+// Safety net: never leave content invisible if the observer misses it
+setTimeout(() => document.querySelectorAll(".reveal").forEach(el => {
+  const r = el.getBoundingClientRect();
+  if (r.top < window.innerHeight + 400) el.classList.add("is-visible");
+}), 1200);
+window.addEventListener("scroll", () => document.querySelectorAll(".reveal:not(.is-visible)").forEach(el => {
+  const r = el.getBoundingClientRect();
+  if (r.top < window.innerHeight + 200) el.classList.add("is-visible");
+}), { passive: true });
 
 // ===================== FOOTER YEAR =====================
 document.getElementById("year").textContent = new Date().getFullYear();
