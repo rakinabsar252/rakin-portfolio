@@ -5,7 +5,7 @@ const projects = [
     desc: "NLP lab project (CSE 414): combined 20,000-row dataset with blind annotation verification (kappa 0.53), TF-IDF baselines, LSTM and fine-tuned DistilBERT reaching 96.33% accuracy and 96.65% suicide recall. IEEE-format paper included.",
     stack: "Python · DistilBERT · LSTM · TF-IDF",
     tags: ["nlp", "ml"],
-    link: "https://github.com/rakinabsar252/MindGuard-Suicidal-Sentence-Detection",
+    link: "https://github.com/rakinafsar252/MindGuard-Suicidal-Sentence-Detection",
     repo: "MindGuard-Suicidal-Sentence-Detection",
     image: "assets/mindguard-banner.png"
   },
@@ -14,7 +14,7 @@ const projects = [
     desc: "Operating System Lab project (CSE 402): Linux Bash system for perishable inventory — expiry alerts, EEF scheduling, expiry-based discounts, sales and reports, with login and flat-file storage.",
     stack: "Linux · Bash · Shell Scripting",
     tags: ["os", "systems"],
-    link: "https://github.com/rakinabsar252/FoodSave",
+    link: "https://github.com/rakinafsar252/FoodSave",
     image: "assets/foodsave-card.png", imgFit: "contain", imgPos: "center",
     repo: "FoodSave"
   },
@@ -23,9 +23,9 @@ const projects = [
     desc: "Full travel booking web app: tour packages and hotel booking, customer accounts and dashboard, and a complete admin panel — all database-driven.",
     stack: "PHP · MySQL · HTML · CSS · JavaScript",
     tags: ["web"],
-    link: "https://github.com/rakinabsar252/GreenWorld-Tour-Travel",
+    link: "https://github.com/rakinafsar252/GreenWorld-Tour-Travel",
     repo: "GreenWorld-Tour-Travel",
-    image: "https://raw.githubusercontent.com/rakinabsar252/GreenWorld-Tour-Travel/main/images/i1.jpg"
+    image: "https://raw.githubusercontent.com/rakinafsar252/GreenWorld-Tour-Travel/main/images/i1.jpg"
   },
   {
     title: "Amar Krishi",
@@ -39,7 +39,7 @@ const projects = [
     desc: "ML app classifying 38 plant disease classes with CNN, XGBoost, LightGBM and Random Forest models, deployed on Streamlit Cloud.",
     stack: "CNN · XGBoost · LightGBM · Streamlit",
     tags: ["ml"],
-    link: "https://github.com/rakinabsar252/Smart-Crop-Disease-Yield-Prediction",
+    link: "https://github.com/rakinafsar252/Smart-Crop-Disease-Yield-Prediction",
     repo: "Smart-Crop-Disease-Yield-Prediction"
   },
   {
@@ -47,7 +47,7 @@ const projects = [
     desc: "Visual maze-solving app with procedural generation and animated BFS, DFS and A* pathfinding, drawn interactively on canvas.",
     stack: "Python · Tkinter",
     tags: ["algorithms"],
-    link: "https://github.com/rakinabsar252/Maze_Solving-in-Python",
+    link: "https://github.com/rakinafsar252/Maze_Solving-in-Python",
     repo: "Maze_Solving-in-Python",
     image: "assets/maze-banner.png"
   },
@@ -56,7 +56,7 @@ const projects = [
     desc: "Java email simulation system implementing CRC-32 error detection, AES-128/CBC encryption, and sliding-window flow control.",
     stack: "Java · NetBeans",
     tags: ["networking", "systems"],
-    link: "https://github.com/rakinabsar252/Email_Simulation_System_in_java",
+    link: "https://github.com/rakinafsar252/Email_Simulation_System_in_java",
     repo: "Email_Simulation_System_in_java"
   },
   {
@@ -200,7 +200,7 @@ renderProjects(projects);
 // ===================== AUTO-SYNC FROM GITHUB =====================
 // Any new public repository added on GitHub appears here automatically
 // on the next page load — no code change needed.
-fetch("https://api.github.com/users/rakinabsar252/repos?per_page=100&sort=updated")
+fetch("https://api.github.com/users/rakinafsar252/repos?per_page=100&sort=updated")
   .then(r => r.ok ? r.json() : Promise.reject(r.status))
   .then(repos => {
     const known = new Set(projects.map(p => (p.repo || "").toLowerCase()));
